@@ -24,7 +24,7 @@
 		"wrangler": "^4.173.1"
 	},
 	"dependencies": {
-		"discord-hono": "^0.23.0",
+		"discord-hono": "^0.23.1",
 		"eslint": "^10.17.0",
 		"jiti": "^2.7.0",
 		"prettier": "^3.10.3",
